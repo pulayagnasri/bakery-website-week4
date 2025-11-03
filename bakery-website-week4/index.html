@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Delights Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Sweet Delights Bakery</h1>
+  </header>
+
+  <!-- Fixed Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Section -->
+  <section id="home" class="slideshow-container">
+    <div class="slide fade">
+      <img src="https://source.unsplash.com/800x400/?cake" alt="Cake">
+    </div>
+    <div class="slide fade">
+      <img src="https://source.unsplash.com/800x400/?cupcake" alt="Cupcake">
+    </div>
+    <div class="slide fade">
+      <img src="https://source.unsplash.com/800x400/?bread" alt="Bread">
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="content">
+    <h2>Our Specialties</h2>
+    <p>Freshly baked cakes, cupcakes, and bread made with love and the finest ingredients.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="content">
+    <h2>About Us</h2>
+    <p>We are a family-owned bakery passionate about creating delightful treats for every occasion.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content">
+    <h2>Contact Us</h2>
+    <p>Email: hello@sweetdelights.com | Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Sweet Delights Bakery. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Simple Slideshow Script
+    let slideIndex = 0;
+    showSlides();
+    function showSlides() {
+      let slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // Change slide every 3 seconds
+    }
+  </script>
+
+</body>
+</html>
